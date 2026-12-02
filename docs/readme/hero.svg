@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="PackHunt: Describe what you need. Get the right Python, npm or Rust library.">
+  <title>PackHunt: Describe what you need. Get the right Python, npm or Rust library.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#a855f7"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.6 0;0.6 0;-0.6 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0"/><stop offset="1" stop-color="#f59e0b" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="type"><rect x="0" y="0" width="0" height="360"><animate attributeName="width" from="0" to="1200" dur="1.6s" begin=".5s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .chip { opacity: 0; animation: up .6s ease-out forwards; }
+    .cell { opacity: 0; animation: blink 4.5s ease-in-out infinite; }
+    .glow { animation: glow 2.6s ease-in-out infinite; }
+    .tw { animation: tw 2.8s ease-in-out infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: .16; } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .chip { opacity: 1; } }
+  </style>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <circle cx="260" cy="90" r="150" fill="#f59e0b"><animateTransform attributeName="transform" type="translate" values="0 0;120 60;0 0" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="280" r="170" fill="#a855f7"><animateTransform attributeName="transform" type="translate" values="0 0;-140 -50;0 0" dur="16s" repeatCount="indefinite"/></circle>
+  </g>
+  <g><g transform="rotate(-18 1010 180)"><path d="M 820 180 a 190 70 0 1 0 380 0 a 190 70 0 1 0 -380 0" fill="none" stroke="#f59e0b" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="4 7"/><circle r="6" fill="#f59e0b"><animateMotion dur="9s" repeatCount="indefinite" path="M 820 180 a 190 70 0 1 0 380 0 a 190 70 0 1 0 -380 0"/></circle></g><g transform="rotate(18 190 180)"><path d="M 76.0 180 a 114.0 42.0 0 1 1 228.0 0 a 114.0 42.0 0 1 1 -228.0 0" fill="none" stroke="#f59e0b" stroke-opacity=".2" stroke-width="1.2"/><circle r="4" fill="#f59e0b"><animateMotion dur="12s" repeatCount="indefinite" path="M 76.0 180 a 114.0 42.0 0 1 1 228.0 0 a 114.0 42.0 0 1 1 -228.0 0"/></circle></g><g transform="rotate(12 1010 180)"><path d="M 760 180 a 250 95 0 1 0 500 0 a 250 95 0 1 0 -500 0" fill="none" stroke="#a855f7" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="4 7"/><circle r="6" fill="#a855f7"><animateMotion dur="13s" repeatCount="indefinite" path="M 760 180 a 250 95 0 1 0 500 0 a 250 95 0 1 0 -500 0"/></circle></g><g transform="rotate(-12 190 180)"><path d="M 40.0 180 a 150.0 57.0 0 1 1 300.0 0 a 150.0 57.0 0 1 1 -300.0 0" fill="none" stroke="#a855f7" stroke-opacity=".2" stroke-width="1.2"/><circle r="4" fill="#a855f7"><animateMotion dur="16s" repeatCount="indefinite" path="M 40.0 180 a 150.0 57.0 0 1 1 300.0 0 a 150.0 57.0 0 1 1 -300.0 0"/></circle></g><g transform="rotate(0 1010 180)"><path d="M 860 180 a 150 150 0 1 0 300 0 a 150 150 0 1 0 -300 0" fill="none" stroke="#f59e0b" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="4 7"/><circle r="6" fill="#f59e0b"><animateMotion dur="17s" repeatCount="indefinite" path="M 860 180 a 150 150 0 1 0 300 0 a 150 150 0 1 0 -300 0"/></circle></g><g transform="rotate(0 190 180)"><path d="M 100.0 180 a 90.0 90.0 0 1 1 180.0 0 a 90.0 90.0 0 1 1 -180.0 0" fill="none" stroke="#f59e0b" stroke-opacity=".2" stroke-width="1.2"/><circle r="4" fill="#f59e0b"><animateMotion dur="20s" repeatCount="indefinite" path="M 100.0 180 a 90.0 90.0 0 1 1 180.0 0 a 90.0 90.0 0 1 1 -180.0 0"/></circle></g><circle cx="1010" cy="180" r="16" fill="#a855f7" class="glow"/><circle cx="190" cy="180" r="10" fill="#f59e0b" class="glow"/></g>
+  <text class="fade" x="600" y="92" text-anchor="middle" font-size="15" letter-spacing="5" fill="#f59e0b" font-weight="600">PACKAGE DISCOVERY</text>
+  <text class="fade" style="animation-delay:.15s" x="600" y="161" text-anchor="middle" font-size="66" font-weight="800" fill="url(#ttl)" letter-spacing="-1">PackHunt</text>
+  <g clip-path="url(#type)"><text x="600" y="228" text-anchor="middle" font-size="25" fill="#c9d1d9">Describe what you need. Get the right Python, npm or Rust library.</text></g>
+  <g class="chip" style="animation-delay:1.60s"><rect x="364" y="252" width="85" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#f59e0b" stroke-opacity=".7"/><text x="406" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Python</text></g><g class="chip" style="animation-delay:1.75s"><rect x="461" y="252" width="120" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#a855f7" stroke-opacity=".7"/><text x="521" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">JavaScript</text></g><g class="chip" style="animation-delay:1.90s"><rect x="593" y="252" width="68" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#f59e0b" stroke-opacity=".7"/><text x="627" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Rust</text></g><g class="chip" style="animation-delay:2.05s"><rect x="673" y="252" width="163" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="#a855f7" stroke-opacity=".7"/><text x="754" y="274" text-anchor="middle" font-size="15" fill="#e6edf3">Semantic search</text></g>
+  <rect x="0" y="352" width="1200" height="8" fill="url(#bar)" opacity=".85"/>
+</svg>
